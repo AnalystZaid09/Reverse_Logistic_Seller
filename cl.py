@@ -3,7 +3,7 @@ import pandas as pd
 import io
 
 st.set_page_config(
-    page_title="Amazon Transaction Report",
+    page_title="Amazon Reverse Logistic Seller Report",
     page_icon="📦",
     layout="wide"
 )
@@ -55,7 +55,7 @@ st.markdown("""
 # ── Header ────────────────────────────────────────────────────────────────────
 st.markdown("""
 <div class="main-header">
-    <h1>📦 Amazon Transaction Report Generator</h1>
+    <h1>📦 Amazon Reverse Logistic Seller Report Generator</h1>
     <p>Upload your source files to auto-generate Orders, Refunds, Returns & Brand Logistics reports</p>
 </div>
 """, unsafe_allow_html=True)
@@ -457,4 +457,5 @@ Column 1 = Order ID, Column 7 = Return Type
     with r3:
         st.markdown("**🔄 Returns Analysis**\nFull returns with payments, RLC, Brand & Manager")
     with r4:
+
         st.markdown("**🏷️ Brand Reverse Logistics**\nBrand-wise sum of Reverse Logistic Charges")
