@@ -129,7 +129,7 @@ if all_uploaded:
             # ── 1. Load Transaction CSV ──────────────────────────────────────
             df = pd.read_csv(
                 transaction_file,
-                skiprows=11,
+                skiprows=13,
                 thousands=",",
                 low_memory=False,
             )
